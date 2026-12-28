@@ -1,4 +1,8 @@
 # CyberGuard Toolkit
+[![CyberGuard Tests](https://github.com/ayooaboooo-sudo/CyberGuard-Toolkit/actions/workflows/python-tests.yml/badge.svg)](https://github.com/ayooaboooo-sudo/CyberGuard-Toolkit/actions/workflows/python-tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Version](https://img.shields.io/badge/Version-v0.1.0-orange)
 
 An early-stage, open-source educational toolkit for local defensive security. Built with Python 3.10+ and the standard library. No third-party packages required.
 
